@@ -52,12 +52,11 @@ to finish before the program exits. You will not modify this file.
 
 Click the invitation link provided by your instructor. A private
 repository will be created for you at:
-`github.com/YOUR_ORG/hello-cuda-YOUR_USERNAME`
-
+`github.com/YOUR_ORG/cuda-hello-world-lab-nautilus-orientation-YOUR_USERNAME`
 Clone it locally:
 ```bash
-git clone https://github.com/YOUR_ORG/hello-cuda-YOUR_USERNAME.git
-cd hello-cuda-YOUR_USERNAME
+git clone https://github.com/YOUR_ORG/cuda-hello-world-lab-nautilus-orientation-YOUR_USERNAME.git cuda-hello
+cd cuda-hello
 ```
 
 ### Step 1.2 — Install kubectl and Configure Nautilus Access
@@ -189,11 +188,10 @@ git config --global user.name  "Your Name"
 Replace the placeholders with your actual values:
 
 ```bash
-git clone https://YOUR_TOKEN@github.com/YOUR_ORG/hello-cuda-YOUR_USERNAME.git \
+git clone https://YOUR_TOKEN@github.com/YOUR_ORG/cuda-hello-world-lab-nautilus-orientation-YOUR_USERNAME.git \
     /workspace
 cd /workspace
 ```
-
 ### Step 4.3 — Build
 
 ```bash
